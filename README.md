@@ -6,7 +6,7 @@ about things I care about, like my own writing.
 
 ## Projects
 
-**[redes-objetivos](https://github.com/xlupusxx/redes-objetivos)** · Do networks that see the same images,
+**[neural-comparisons](https://github.com/xlupusxx/neural-comparisons)** · Do networks that see the same images,
 but are trained for different objectives, end up learning the same thing inside?
 I trained 42 networks (CNN, ResNet and ViT) on CIFAR-10 with six objectives (classification,
 autoencoder, denoising, colorization, rotation prediction and contrastive learning) and compared their
